@@ -1,0 +1,1 @@
+hourly_target_id,daily_target_id,entity_type,entity_id,target_date,hour_index,hour_start,hour_end,baseline_target,adjusted_target,is_break_hour,is_redistributed,redistribution_reason,locked,updated_by,updated_at

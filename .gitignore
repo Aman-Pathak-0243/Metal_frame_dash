@@ -1,0 +1,7 @@
+node_modules/
+.next/
+*.tmp-*
+.env*.local
+details.md
+PLAN.md
+plan_2.md

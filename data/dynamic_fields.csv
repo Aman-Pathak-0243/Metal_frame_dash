@@ -1,0 +1,4 @@
+field_id,field_key,field_label,field_level,data_type,unit,min_value,max_value,default_value,is_required,aggregation_type,display_order,is_system_field,is_active,created_at,updated_at
+FLD-001,rework,Rework,both,integer,pcs,0,,0,false,sum,0,false,true,2026-01-01T00:00:00.000Z,2026-01-01T00:00:00.000Z
+FLD-002,scrap,Scrap,both,integer,pcs,0,,0,false,sum,1,false,true,2026-01-01T00:00:00.000Z,2026-01-01T00:00:00.000Z
+FLD-003,machine_utilization,Machine Utilization,station,percentage,%,0,100,,false,average,2,false,true,2026-01-01T00:00:00.000Z,2026-01-01T00:00:00.000Z

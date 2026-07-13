@@ -1,0 +1,6 @@
+assignment_id,field_id,entity_type,entity_scope,is_active,created_at
+FDA-001,FLD-001,station,ALL,true,2026-01-01T00:00:00.000Z
+FDA-002,FLD-001,substation,ALL,true,2026-01-01T00:00:00.000Z
+FDA-003,FLD-002,station,ALL,true,2026-01-01T00:00:00.000Z
+FDA-004,FLD-002,substation,ALL,true,2026-01-01T00:00:00.000Z
+FDA-005,FLD-003,station,ALL,true,2026-01-01T00:00:00.000Z

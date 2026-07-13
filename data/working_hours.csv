@@ -1,0 +1,2 @@
+working_hours_id,day_of_week,day_start_time,day_end_time,is_active
+WH-001,ALL,08:00,18:00,true

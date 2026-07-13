@@ -1,0 +1,3 @@
+station_id,station_name,station_code,description,display_order,is_active,created_at,updated_at
+STN-001,Soldering,SOLD,Soldering line for metal frame joints,0,true,2026-01-01T00:00:00.000Z,2026-01-01T00:00:00.000Z
+STN-002,Assembly,ASM,Frame assembly station,1,true,2026-01-01T00:00:00.000Z,2026-01-01T00:00:00.000Z

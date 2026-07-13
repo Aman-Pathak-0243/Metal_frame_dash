@@ -1,0 +1,4 @@
+substation_id,station_id,substation_name,substation_code,description,display_order,is_active,created_at,updated_at
+SUB-001,STN-001,Rimlock Soldering,RIMLOCK,Rimlock joint soldering,0,true,2026-01-01T00:00:00.000Z,2026-01-01T00:00:00.000Z
+SUB-002,STN-001,Nosebase Soldering,NOSEBASE,Nosebase joint soldering,1,true,2026-01-01T00:00:00.000Z,2026-01-01T00:00:00.000Z
+SUB-003,STN-001,Temple Soldering,TEMPLE,Temple joint soldering,2,true,2026-01-01T00:00:00.000Z,2026-01-01T00:00:00.000Z

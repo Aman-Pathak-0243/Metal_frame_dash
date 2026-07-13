@@ -1,0 +1,2 @@
+window_setting_id,scope_type,station_id,is_restriction_enabled,window_start_offset_minutes,window_duration_minutes,grace_period_minutes,is_active
+TUW-001,global,,true,0,15,0,true

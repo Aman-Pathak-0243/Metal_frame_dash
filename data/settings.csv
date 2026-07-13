@@ -1,0 +1,5 @@
+setting_key,setting_value,setting_type,category,description
+default_redistribution_strategy,automatic,string,targets,Fallback redistribution strategy for new daily targets
+default_automatic_mode,even,string,targets,Fallback automatic-mode formula (only "even" is implemented today)
+ui_default_theme,light,string,ui,Default theme for new sessions
+factory_name,Metal Frame Manufacturing Department,string,general,Display name shown in the app header
